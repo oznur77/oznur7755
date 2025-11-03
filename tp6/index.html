@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="pink">
+    <h1>Formulaire d'inscription</h1>
+    <form action>
+      <table>
+          <tbody>
+                <tr>
+                    <td>
+       <label for="username">Nom d'utilisateur:</label>
+          </td>
+             <td>
+               <input type="text" placeholder="Entrez votre nom d'utilisateur" id>
+                 </td>
+                    </tr>
+                    <tr>
+                      <td>
+                     <label for="pasword">Mot de passe :</label>
+                    </td>
+                    <td>
+                        <input type="password" name="motdepasse" id>
+                    </td>
+                    </tr>
+                    <tr>
+                    <td>
+                        <label for="confirmepasword">Confirmer le mot de passe :</label>
+                    </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="mail">Adresse mail</label> <br>
+                    </td>
+                    <td>
+                 <input type="email" name="mail" id placeholder="Entrez votre adresse mail"> <br>
+                    </td>
+                    </tr>
+                    <tr>
+                        <td>
+                 <label for="date">Date de naissance :</label> <br>
+                        </td>
+                        <td>
+                        <input type="date" name="dare" id>
+                        </td>
+                        </tr>
+                        <tr>
+                     <td>
+                   <label for="genre">Choisir votre genre :</label> <br>
+                     </td>
+                     <td>
+                   <input type="radio" id name="genre" value="homme">
+                   <label for="genre">Homme</label> <br>
+                   <input type="radio" id name="genre" value="femme">
+                   <label for="genre">Femme</label> <br>
+                   <input type="radio" id name="genre" value="Autre">
+                   <label for="genre">Autre</label> <br>
+                  </td>
+                 </tr>
+              </tbody>
+             </table>
+              <br>
+            <label for="conditions">J'accepte les conditions générales :</label>
+            <input type="checkbox" id="conditions" checked>
+             <br>
+          <input type="submit" value="Envoyer">
+         </form>
+         <footer>
+           
+      </footer>
+        <form action="../index.html">
+        <button type="submit"> Retour a l'acceuil</button>
+    </form>
+
+                    
+    
+</body>
+</html>

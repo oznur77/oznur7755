@@ -1,0 +1,100 @@
+body{
+    font-family: Verdana, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    width: 100%;
+    background-color: rgb(255, 127, 127);
+}
+nav > ul{
+    margin: 0px;
+    padding: 0px;
+
+}
+nav li{
+    list-style-type: none;
+}
+nav > ul > li{
+    float: left;
+    position: relative;
+}
+nav a{
+    display: inline-block;
+    text-decoration: none;
+}
+nav > ul > li >a{
+    padding: 20px 30px;
+    color: rgb(242, 242, 0);
+}
+.submenu{
+    display: none;
+}
+nav input[type=checkbox]{
+    display: none;
+}
+.menu-mobile{
+    display: none;
+}
+nav > ul::after{
+    content:"";
+    display: table;
+    clear: both;
+}
+nav li:hover .submenu{
+    display: inline-block;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    padding: 0px;
+    z-index: 100000;
+}
+.submenu li{
+    border-bottom: 1px solid plum;
+}
+.submenu li a{
+    padding: 15px 30px;
+    font-size: 13px;
+    color:rgb(4, 0, 255);
+    width: 270px;
+}
+.menu-html:hover{
+    border-top: 5px solid red;
+    background-color: aquamarine(228,77,38,0.15);
+}
+.menu-css:hover{
+    border-top: 5px solid purple;
+}
+.menu-js:hover{
+    border-top: 5px solid blue;
+    background-color: aqua(241,221,79,0.15);
+}
+.menu-contact:hover{
+    border-top: 5px solid pink;
+    background-color: bisque(220,220,220,0.15);
+}
+nav > ul > li:hover a{
+    padding: 15px 30px 20px 30px;
+}
+.menu-html .submenu{
+    background-color: blanchedalmond(230,100,40);
+}
+.menu-css .submenu{
+    background-color: blueviolet(000,160,240);
+}
+.menu-js .submenu{
+    background-color: brown(251,216,99);
+}
+.submenu li:hover a{
+    color:rgb(16, 208, 208);
+    font-weight: bold;
+}
+.menu-html .submenu li:hover{
+    background-color: aquamarine(210,77,60);
+}   
+.menu-css .submenu li:hover{
+    background-color: bisque(000,115,200);
+}
+.menu-js .submenu li:hover{
+    background-color: aliceblue(200,165,75);
+}

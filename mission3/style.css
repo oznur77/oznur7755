@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+a.retour {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  display: inline-block;
+  text-decoration: none;
+  border: 2px solid #fe2828;
+  padding: 4px 8px;
+  background-color: #dcd4ff;
+  color: #d71919;
+  font-weight: bold;
+}
+
+body.sommaire {
+  background-color: #f39a87; 
+}
+
+.sommaire h1 {
+  margin-top: 100px;
+  font-size: 2.2em;
+  color: #000;
+}
+
+.sommaire .menu a {
+  display: block;
+  color: #15008c;
+  text-decoration: underline;
+  font-weight: bold;
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.sommaire .menu a:hover {
+  color: #a787d4;
+}
+
+body.formulaire {
+  background-color: #9fb2fd;
+  color: white;
+}
+
+form {
+  background-color: #99adfb;
+  width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+}
+
+table {
+  width: 100%;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 90%;
+  padding: 6px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+  width: auto;
+}
+
+input[type="submit"] {
+  background-color: #c5b3f0;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+input[type="submit"]:hover {
+  background-color: #a998e0;
+}
